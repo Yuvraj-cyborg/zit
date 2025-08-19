@@ -1,0 +1,19 @@
+# Zig build artifacts
+zig-out/
+.zig-cache/
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE specific files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+
+# Crash logs
+*.crash
+
+.zit
